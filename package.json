@@ -1,0 +1,20 @@
+{
+  "name": "map",
+  "version": "1.0.0",
+  "description": "Домашка Map",
+  "main": "index.js",
+  "scripts": {
+    "build": "webpack --mode=development",
+    "test": "jest --coverage",
+    "lint": "eslint src/**/*.js tests/**/*.js"
+  },
+  "devDependencies": {
+    "eslint": "8.57.1",
+    "jest": "30.1.3",
+    "webpack": "5.101.3",
+    "webpack-cli": "5.1.4",
+    "@babel/core": "7.28.3",
+    "@babel/preset-env": "7.28.3",
+    "babel-jest": "30.1.2"
+  }
+}
